@@ -1,0 +1,17 @@
+/home/santanafx/tomar-banho/tomar-banho.Infrastructure/bin/Debug/net10.0/tomar-banho.Infrastructure.deps.json
+/home/santanafx/tomar-banho/tomar-banho.Infrastructure/bin/Debug/net10.0/tomar-banho.Infrastructure.dll
+/home/santanafx/tomar-banho/tomar-banho.Infrastructure/bin/Debug/net10.0/tomar-banho.Infrastructure.pdb
+/home/santanafx/tomar-banho/tomar-banho.Infrastructure/bin/Debug/net10.0/tomar-banho.Application.dll
+/home/santanafx/tomar-banho/tomar-banho.Infrastructure/bin/Debug/net10.0/tomar-banho.Core.dll
+/home/santanafx/tomar-banho/tomar-banho.Infrastructure/bin/Debug/net10.0/tomar-banho.Core.pdb
+/home/santanafx/tomar-banho/tomar-banho.Infrastructure/bin/Debug/net10.0/tomar-banho.Application.pdb
+/home/santanafx/tomar-banho/tomar-banho.Infrastructure/obj/Debug/net10.0/tomar-banho.Infrastructure.csproj.AssemblyReference.cache
+/home/santanafx/tomar-banho/tomar-banho.Infrastructure/obj/Debug/net10.0/tomar-banho.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+/home/santanafx/tomar-banho/tomar-banho.Infrastructure/obj/Debug/net10.0/tomar-banho.Infrastructure.AssemblyInfoInputs.cache
+/home/santanafx/tomar-banho/tomar-banho.Infrastructure/obj/Debug/net10.0/tomar-banho.Infrastructure.AssemblyInfo.cs
+/home/santanafx/tomar-banho/tomar-banho.Infrastructure/obj/Debug/net10.0/tomar-banho.Infrastructure.csproj.CoreCompileInputs.cache
+/home/santanafx/tomar-banho/tomar-banho.Infrastructure/obj/Debug/net10.0/tomar-ba.565B203F.Up2Date
+/home/santanafx/tomar-banho/tomar-banho.Infrastructure/obj/Debug/net10.0/tomar-banho.Infrastructure.dll
+/home/santanafx/tomar-banho/tomar-banho.Infrastructure/obj/Debug/net10.0/refint/tomar-banho.Infrastructure.dll
+/home/santanafx/tomar-banho/tomar-banho.Infrastructure/obj/Debug/net10.0/tomar-banho.Infrastructure.pdb
+/home/santanafx/tomar-banho/tomar-banho.Infrastructure/obj/Debug/net10.0/ref/tomar-banho.Infrastructure.dll

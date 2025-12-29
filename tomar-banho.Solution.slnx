@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="tomar-banho.api/tomar-banho.api.csproj" />
+  <Project Path="tomar-banho.Application/tomar-banho.Application.csproj" />
+  <Project Path="tomar-banho.Core/tomar-banho.Core.csproj" />
+  <Project Path="tomar-banho.Infrastructure/tomar-banho.Infrastructure.csproj" />
+</Solution>

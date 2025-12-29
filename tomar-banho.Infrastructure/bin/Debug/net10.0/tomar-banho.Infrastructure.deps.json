@@ -1,0 +1,56 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "tomar-banho.Infrastructure/1.0.0": {
+        "dependencies": {
+          "tomar-banho.Application": "1.0.0",
+          "tomar-banho.Core": "1.0.0"
+        },
+        "runtime": {
+          "tomar-banho.Infrastructure.dll": {}
+        }
+      },
+      "tomar-banho.Application/1.0.0": {
+        "dependencies": {
+          "tomar-banho.Core": "1.0.0"
+        },
+        "runtime": {
+          "tomar-banho.Application.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      },
+      "tomar-banho.Core/1.0.0": {
+        "runtime": {
+          "tomar-banho.Core.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "tomar-banho.Infrastructure/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "tomar-banho.Application/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "tomar-banho.Core/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
